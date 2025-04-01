@@ -13,6 +13,7 @@
 Hunyuan Video is an open source AI based video generator. This version of the Hunyuan Video generator is optimized by DeepMeepBeep for runing on consumer GPUs with 24GB VRAM (optimally), or as low as 6GB VRAM (minimally).&#xD;
  &#xD;
 NOTE: On first start-up, a number of inference models and libraries will be downloaded to the cache folder. Be patient. It will be up to 15 GB of storage. &#xD;
+  </Overview>
   <Category>AI: Productivity: Status:Beta</Category>
   <WebUI>http://[IP]:[PORT:7860]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/olilanz/unraid-templates/refs/heads/main/ai-hunyuan-video-gp.xml</TemplateURL>
